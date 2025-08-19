@@ -52,7 +52,7 @@ flask_doc_manager/
 ## Quick Start
 1. Clone the project
 ```bash
-git clone <your-repo-url>
+git clone git@github.com:zainchodry/flask_doc_manager.git
 cd flask_doc_manager
 ```
 2. Create virtual environment and install dependencies
