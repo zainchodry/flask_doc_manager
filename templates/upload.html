@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-6 col-lg-5">
+    <div class="card shadow-sm p-4">
+      <h2 class="text-center text-info mb-4">📤 Upload Document</h2>
+      <form method="POST" enctype="multipart/form-data">
+        {{ form.hidden_tag() }}
+
+        <!-- File Input -->
+        <div class="mb-3">
+          {{ form.file.label(class="form-label fw-semibold") }}
+          {{ form.file(class="form-control") }}
+        </div>
+
+        <!-- Submit -->
+        <div class="d-grid">
+          {{ form.submit(class="btn btn-info btn-lg text-white") }}
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}
